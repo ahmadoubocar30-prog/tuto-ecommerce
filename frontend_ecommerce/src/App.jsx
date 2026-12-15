@@ -1,10 +1,10 @@
 import { useState } from 'react'
-import './App.css'
 import { Route, Routes } from 'react-router-dom'
 import Home from './Pages/Home.jsx';
 import Auth from './Pages/Auth.jsx';
 import Checkout from './Pages/Checkout.jsx';
 import Navbar from './components/Navbar.jsx';
+import AuthProvider from './context/AuthContext.jsx';
 
 
 
@@ -12,6 +12,7 @@ function App() {
  
 
   return (
+    <AuthProvider>
     <div className='App'>
       <Navbar />
       <Routes>
@@ -21,6 +22,7 @@ function App() {
       </Routes>
      
     </div>
+    </AuthProvider>
   )
 }
 

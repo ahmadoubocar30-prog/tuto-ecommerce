@@ -2,9 +2,9 @@ import { Link } from "react-router-dom"
 export default function Navbar(){
 
     return (
-        <nav className="navbar">
+        <nav className="my-navbar ">
 
-            <div className="navbar-container">
+            <div className="my-navbar-container">
                 <Link to="/" className="navbar-brand">DripZone</Link>
                 <div className="navbar-links">
                     <Link to="/" className="navbar-link">Home</Link>

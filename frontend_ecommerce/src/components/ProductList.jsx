@@ -1,6 +1,10 @@
 import { useEffect, useState } from "react"
 import { Link } from "react-router-dom";
 
+
+
+
+
 export default function ProductList(){
     const [products, setProducts]= useState([]);
     const [loading, setLoading]= useState(true);
@@ -31,7 +35,7 @@ export default function ProductList(){
 
     return (
          <div className="container">
-                <h2 className="page-title">Our Products</h2>
+                <h2 className="page-title" > Our Products</h2>
                 <div className="product-grid">
 
                     {products.map(product => (
